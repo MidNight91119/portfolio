@@ -1,6 +1,7 @@
-# ayushbhagwat.vercel.app
+# Ayush Bhagwat’s earlier portfolio
 
-My portfolio. Vite + React + TypeScript + Tailwind, static build, deployed on Vercel.
+Visit [ayushbhagwat.com](https://ayushbhagwat.com) for my current interactive portfolio, AyuOS.
+This repository contains my earlier portfolio, a static site built with Vite, React, TypeScript, and Tailwind.
 
 - All text lives in [`src/content.ts`](src/content.ts). Edit that, not the components.
 - The resume button serves `public/ayush_resume.pdf`; replace the file to update it.
